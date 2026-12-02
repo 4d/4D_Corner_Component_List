@@ -240,6 +240,10 @@
 {
 "title": "OpenID",
 "repository": "https://github.com/miyako/openid",
-"path_logo": "https://raw.githubusercontent.com/miyako/openid/refs/heads/main/component/openid/Resources/logo.png"
+"path_logo": "https://raw.githubusercontent.com/miyako/openid/refs/heads/main/component/openid/Resources/logo.png",
+{
+"title": "Tabularis 4D",
+"repository": "https://github.com/miyako/tabularis-4d",
+"path_logo": "https://raw.githubusercontent.com/miyako/tabularis-4d/refs/heads/main/component/tabularis-4d/Resources/logo.png"
 }
 ]
