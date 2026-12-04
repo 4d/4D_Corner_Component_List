@@ -246,5 +246,10 @@
 "title": "Tabularis 4D",
 "repository": "https://github.com/miyako/tabularis-4d",
 "path_logo": "https://raw.githubusercontent.com/miyako/tabularis-4d/refs/heads/main/component/tabularis-4d/Resources/logo.png"
+},
+{
+"title": "Monitor",
+"repository": "https://github.com/miyako/dashboard",
+"path_logo": "https://raw.githubusercontent.com/miyako/dashboard/refs/heads/main/component/dashboard/Resources/logo.png"
 }
 ]
