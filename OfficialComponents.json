@@ -246,5 +246,55 @@
 "title": "Tabularis 4D",
 "repository": "https://github.com/miyako/tabularis-4d",
 "path_logo": "https://raw.githubusercontent.com/miyako/tabularis-4d/refs/heads/main/component/tabularis-4d/Resources/logo.png"
+},
+{
+"title": "Overlay",
+"repository": "https://github.com/miyako/Overlay",
+"path_logo": "https://raw.githubusercontent.com/miyako/Overlay/refs/heads/main/component/Overlay/Resources/logo.png"
+},
+{
+"title": "Document Parser",
+"repository": "https://github.com/miyako/document-parser",
+"path_logo": "https://raw.githubusercontent.com/miyako/document-parser/refs/heads/main/component/document-parser/Resources/logo.png"
+},
+{
+"title": "MLLP",
+"repository": "https://github.com/miyako/MLLP",
+"path_logo": "https://raw.githubusercontent.com/miyako/MLLP/refs/heads/main/component/MLLP/Resources/logo.png"
+},
+{
+"title": "Shadow",
+"repository": "https://github.com/miyako/shadow",
+"path_logo": "https://raw.githubusercontent.com/miyako/shadow/refs/heads/main/component/shadow/Resources/logo.png"
+},
+{
+"title": "Draft Email",
+"repository": "https://github.com/miyako/DraftEmail",
+"path_logo": "https://raw.githubusercontent.com/miyako/DraftEmail/refs/heads/main/component/DraftEmail/Resources/logo.png"
+},
+{
+"title": "Date and Time",
+"repository": "https://github.com/miyako/DateTime",
+"path_logo": "https://raw.githubusercontent.com/miyako/DateTime/refs/heads/main/component/DateTime/Resources/logo.png"
+},
+{
+"title": "Display Scale",
+"repository": "https://github.com/miyako/DisplayScale",
+"path_logo": "https://raw.githubusercontent.com/miyako/DisplayScale/refs/heads/main/component/DisplayScale/Resources/logo.png"
+},
+{
+"title": "Dashboard Monitor",
+"repository": "https://github.com/miyako/dashboard",
+"path_logo": "https://raw.githubusercontent.com/miyako/dashboard/refs/heads/main/component/dashboard/Resources/logo.png"
+},
+{
+"title": "Docling for 4D",
+"repository": "https://github.com/miyako/docling-4d",
+"path_logo": "https://raw.githubusercontent.com/miyako/docling-4d/refs/heads/main/component/docling-4d/Resources/logo.png"
+},
+{
+"title": "WebP for 4D",
+"repository": "https://github.com/miyako/webp",
+"path_logo": "https://raw.githubusercontent.com/miyako/webp/refs/heads/main/component/webp/Resources/logo.png"
 }
 ]
