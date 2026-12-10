@@ -246,5 +246,35 @@
 "title": "Tabularis 4D",
 "repository": "https://github.com/miyako/tabularis-4d",
 "path_logo": "https://raw.githubusercontent.com/miyako/tabularis-4d/refs/heads/main/component/tabularis-4d/Resources/logo.png"
+},
+{
+"title": "OpenAPI for 4D",
+"repository": "https://github.com/miyako/OpenAPI",
+"path_logo": "https://raw.githubusercontent.com/miyako/OpenAPI/refs/heads/main/component/OpenAPI/Resources/logo.png"
+},
+{
+"title": "Serial Port",
+"repository": "https://github.com/miyako/SerialPort",
+"path_logo": "https://raw.githubusercontent.com/miyako/SerialPort/refs/heads/main/component/SerialPort/Resources/logo.png"
+},
+{
+"title": "CalDAV for 4D",
+"repository": "https://github.com/miyako/CalDAV",
+"path_logo": "https://raw.githubusercontent.com/miyako/CalDAV/refs/heads/main/component/CalDAV/Resources/logo.png"
+},
+{
+"title": "CardDAV for 4D",
+"repository": "https://github.com/miyako/CardDAV",
+"path_logo": "https://raw.githubusercontent.com/miyako/CardDAV/refs/heads/main/component/CardDAV/Resources/logo.png"
+},
+{
+"title": "Mesh for 4D",
+"repository": "https://github.com/miyako/mesh",
+"path_logo": "https://raw.githubusercontent.com/miyako/mesh/refs/heads/main/component/mesh/Resources/logo.png"
+},
+{
+"title": "LDAP for 4D",
+"repository": "https://github.com/miyako/ldap",
+"path_logo": "https://raw.githubusercontent.com/miyako/ldap/refs/heads/main/component/ldap/Resources/logo.png"
 }
 ]
