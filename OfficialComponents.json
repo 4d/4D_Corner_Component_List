@@ -178,6 +178,10 @@
 "repository": "https://github.com/vdelachaux/SVG-with-Classes"
 },
 {
+"title": "Regex with Classes",
+"repository": "https://github.com/vdelachaux/Regex-with-Classes"
+},
+{
 "title": "Fulgur for 4D",
 "repository": "https://github.com/miyako/fulgur",
 "path_logo": "https://raw.githubusercontent.com/miyako/fulgur/refs/heads/main/fulgur/Resources/logo.png"
